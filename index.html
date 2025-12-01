@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICLUITEC - Plataforma de Gestão Educacional</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header class="header-azul">
+        <div class="container header-container">
+            
+            <div class="logo-area">
+                <img src="img icluitec.jpeg" alt="Logo ICLUITEC com Chapéu de Formatura" class="site-logo">
+                <div class="titulo-tagline">
+                    <h1>ICLUTEC</h1>
+                    <p>Plataforma de Gestão Educacional</p>
+                </div>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#login" class="nav-link">Login</a></li>
+                    <li><a href="#profissionais" class="nav-link">Voluntários</a></li>
+                    <li><a href="#notas" class="nav-link">Gerenciamento</a></li>
+                    <li><a href="#aluno" class="nav-link">Área Aluno</a></li>
+                    <li><a href="#professor" class="nav-link">Área Professor</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section id="login" class="secao secao-azul-claro">
+            <h2>🔐 Acesso ao Sistema</h2>
+            <div class="login-card">
+                <h3>Login</h3>
+                <form>
+                    <input type="text" placeholder="Matrícula / Usuário" required>
+                    <input type="password" placeholder="Senha" required>
+                    <button type="submit" class="btn-amarelo">Entrar</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="profissionais" class="secao">
+            <h2>🤝 Profissionais e Voluntários</h2>
+            <div class="info-grid">
+                <p>Informações sobre o corpo docente e colaboradores. Área para cadastro e gestão de voluntários.</p>
+                <div class="card-info">
+                    <h4>Vagas de Colaboração</h4>
+                    <p>Veja como fazer parte da equipe ICLUITEC.</p>
+                    <button class="btn-amarelo" style="margin-top: 10px;">Ajuda ao Profissional Voluntário</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="notas" class="secao secao-azul-claro">
+            <h2>📊 Adicionais e Gerenciamento de Notas (Admin/Staff)</h2>
+            <div class="info-grid">
+                <div class="card-info">
+                    <h4>Registro de Notas</h4>
+                    <p>Lançamento e edição de notas de avaliações (Acesso Restrito).</p>
+                </div>
+                <div class="card-info">
+                    <h4>Controle de Presença</h4>
+                    <p>Gestão de frequência e faltas dos alunos.</p>
+                </div>
+                <div class="card-info">
+                    <h4>Relatórios Adicionais</h4>
+                    <p>Acesso a dados estatísticos e desempenho geral.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="aluno" class="secao area-restrita">
+            <h2>🧑‍🎓 Área do Aluno</h2>
+            <p>Portal do aluno: Visualização de notas, faltas, materiais didáticos e acesso a ferramentas.</p>
+            
+            <div class="seletor-escola">
+                <label for="selecao-escola-aluno">Selecione Sua Escola:</label>
+                <select id="selecao-escola-aluno">
+                    <option value="">-- Escolha --</option>
+                    <option value="escolaA">Escola Municipal A</option>
+                    <option value="escolaB">Escola Estadual B</option>
+                    <option value="escolaC">ICLUTEC Unidade C</option>
+                </select>
+            </div>
+            
+            <div class="disciplinas-lista">
+                <h3>Minhas Disciplinas:</h3>
+                <ul>
+                    <li>Matemática</li>
+                    <li>Língua Portuguesa</li>
+                    <li>História</li>
+                    <li>Geografia</li>
+                    <li>Ciências</li>
+                </ul>
+            </div>
+            
+            <div class="painel-funcionalidades">
+                <button class="btn-azul">Configurações</button>
+                <button class="btn-azul">Gerenciamento de Notas</button>
+                <button class="btn-azul">Cursos Adicionais</button>
+            </div>
+        </section>
+
+        <section id="professor" class="secao area-restrita">
+            <h2>👨‍🏫 Área do Professor</h2>
+            <p>Portal do professor com ferramentas de lançamento de notas, comunicação e planejamento.</p>
+            
+            <div class="seletor-escola">
+                <label for="selecao-escola-professor">Selecione Sua Escola:</label>
+                <select id="selecao-escola-professor">
+                    <option value="">-- Escolha --</option>
+                    <option value="escolaA">Escola Municipal A</option>
+                    <option value="escolaB">Escola Estadual B</option>
+                    <option value="escolaC">ICLUTEC Unidade C</option>
+                </select>
+            </div>
+
+            <div class="disciplinas-lista">
+                <h3>Disciplinas Lecionadas:</h3>
+                <ul>
+                    <li>Língua Portuguesa (6º Ano)</li>
+                    <li>Redação (7º Ano)</li>
+                </ul>
+            </div>
+            
+            <div class="painel-funcionalidades">
+                <button class="btn-azul btn-destaque-amarelo">Gerenciamento de Notas e Frequências</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer-azul">
+        <div class="container">
+            <p>
+                <img src="img icluitec.jpeg" alt="Logo ICLUITEC" class="footer-logo"> 
+                CopyRight - Todos os Direitos Reservados - 2025 / ICLUITEC - Plataforma de Gestão
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
